@@ -59,9 +59,9 @@ C++, Llama 3, Gemini, Groq, AI Integration, CAD Design, Hardware Integration
 
 ## Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Tovi: an AI friend that plays Minecraft with you](https://tinkerbotics.com/tovi-an-ai-friend-that-plays-minecraft-with-you/)
 - [copresence: Live Discord Rich Presence for Claude Code, Codex, Cursor, Gemini CLI &amp; OpenCode](https://tinkerbotics.com/copresence-discord-rich-presence-ai-coding-agents/)
 - [Fair-RLVR: Teaching LLMs to Reason Fairly Using Verifiable Rewards Instead of RLHF](https://tinkerbotics.com/fair-rlvr-reducing-stereotype-bias-llm-verifiable-rewards/)
 - [Show Your Wireless Razer Battery Level Right in the Windows Taskbar](https://tinkerbotics.com/razer-taskbar-windows-battery-tray-icon-synapse-4/)
 - [PrismRhythm: AI-Directed Razer Chroma RGB Lighting That Follows a Song&#39;s Emotion](https://tinkerbotics.com/prismrhythm-ai-razer-chroma-emotion-rgb-lighting/)
-- [Control Autodesk Fusion 360 with AI Using Fusion Native MCP &lpar;No Add-In Required&rpar;](https://tinkerbotics.com/fusion-native-mcp-autodesk-fusion-360-ai-control/)
 <!-- BLOG-POST-LIST:END -->
